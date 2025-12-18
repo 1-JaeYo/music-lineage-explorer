@@ -1,0 +1,147 @@
+[
+  {
+    "title": "Amen Break",
+    "artist": "The Winstons",
+    "sampled_from": [],
+    "sampled_in": [
+      "Straight Outta Compton",
+      "Gimme the Loot",
+      "Shook Ones, Part II",
+      "Firestarter"
+    ]
+  },
+  {
+    "title": "Straight Outta Compton",
+    "artist": "N.W.A",
+    "sampled_from": ["Amen Break"],
+    "sampled_in": []
+  },
+  {
+    "title": "Gimme the Loot",
+    "artist": "The Notorious B.I.G.",
+    "sampled_from": ["Amen Break"],
+    "sampled_in": []
+  },
+  {
+    "title": "Shook Ones, Part II",
+    "artist": "Mobb Deep",
+    "sampled_from": ["Amen Break"],
+    "sampled_in": []
+  },
+  {
+    "title": "Firestarter",
+    "artist": "The Prodigy",
+    "sampled_from": ["Amen Break"],
+    "sampled_in": []
+  },
+  {
+    "title": "Think (About It)",
+    "artist": "Lyn Collins",
+    "sampled_from": [],
+    "sampled_in": [
+      "Juicy",
+      "It Takes Two",
+      "Paid in Full"
+    ]
+  },
+  {
+    "title": "Juicy",
+    "artist": "The Notorious B.I.G.",
+    "sampled_from": ["Think (About It)"],
+    "sampled_in": []
+  },
+  {
+    "title": "It Takes Two",
+    "artist": "Rob Base & DJ E-Z Rock",
+    "sampled_from": ["Think (About It)"],
+    "sampled_in": []
+  },
+  {
+    "title": "Paid in Full",
+    "artist": "Eric B. & Rakim",
+    "sampled_from": ["Think (About It)"],
+    "sampled_in": []
+  },
+  {
+    "title": "Funky Drummer",
+    "artist": "James Brown",
+    "sampled_from": [],
+    "sampled_in": [
+      "Fight the Power",
+      "Let Me Ride",
+      "Bring the Noise"
+    ]
+  },
+  {
+    "title": "Fight the Power",
+    "artist": "Public Enemy",
+    "sampled_from": ["Funky Drummer"],
+    "sampled_in": []
+  },
+  {
+    "title": "Let Me Ride",
+    "artist": "Dr. Dre",
+    "sampled_from": ["Funky Drummer"],
+    "sampled_in": []
+  },
+  {
+    "title": "Bring the Noise",
+    "artist": "Public Enemy",
+    "sampled_from": ["Funky Drummer"],
+    "sampled_in": []
+  },
+  {
+    "title": "Bound",
+    "artist": "Ponderosa Twins Plus One",
+    "sampled_from": [],
+    "sampled_in": ["Bound 2"]
+  },
+  {
+    "title": "Bound 2",
+    "artist": "Kanye West",
+    "sampled_from": ["Bound"],
+    "sampled_in": []
+  },
+  {
+    "title": "I Got a Woman",
+    "artist": "Ray Charles",
+    "sampled_from": [],
+    "sampled_in": ["Gold Digger"]
+  },
+  {
+    "title": "Gold Digger",
+    "artist": "Kanye West",
+    "sampled_from": ["I Got a Woman"],
+    "sampled_in": []
+  },
+  {
+    "title": "Super Freak",
+    "artist": "Rick James",
+    "sampled_from": [],
+    "sampled_in": ["U Can't Touch This"]
+  },
+  {
+    "title": "U Can't Touch This",
+    "artist": "MC Hammer",
+    "sampledFrom": ["Super Freak"],
+    "sampled_in": []
+  },
+  {
+    "title": "No Diggity",
+    "artist": "Blackstreet",
+    "sampled_from": ["Grandma's Hands"],
+    "sampled_in": []
+  },
+  {
+    "title": "Grandma's Hands",
+    "artist": "Bill Withers",
+    "sampled_from": [],
+    "sampled_in": ["No Diggity"]
+  },
+  {
+    "title": "Silent Track",
+    "artist": "Unknown",
+    "sampled_from": [],
+    "sampled_in": []
+  }
+]
